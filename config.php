@@ -5,7 +5,7 @@ declare(strict_types=1);
 const DB_HOST = 'localhost:3307';
 const DB_NAME = 'comidas_express';
 const DB_USER = 'root';
-const DB_PASS = 'Carlos2108.';
+const DB_PASS = 'Carlos.';
 // ===================================
 
 // SOLO para demostración local: muestra un enlace de recuperación en pantalla.
